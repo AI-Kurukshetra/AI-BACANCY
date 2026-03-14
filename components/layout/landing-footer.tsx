@@ -78,7 +78,7 @@ export function LandingFooter() {
                 {column.links.map((link) => (
                   <li key={link.name}>
                     <Link 
-                      href={link.href}
+                      href={link.href as any}
                       className="text-sm text-muted-foreground hover:text-primary transition-colors"
                     >
                       {link.name}
